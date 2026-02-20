@@ -1,0 +1,27 @@
+.volume-range {
+  -webkit-appearance: none;
+  width: 100px;
+  height: 4px;
+  background: #dee2e6;
+  border-radius: 2px;
+  outline: none;
+  pointer-events: none;
+}
+
+.volume-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 8px;
+  height: 10px;
+  background: white;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.volume-range::-moz-range-thumb {
+  width: 8px;
+  height: 8px;
+  background: white;
+  border-radius: 50%;
+  border: none;
+  pointer-events: none;
+}
